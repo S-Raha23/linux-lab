@@ -1,0 +1,24 @@
+# Linux Day 6 — teach-back + PHASE 1 CHECKPOINT. No notes. Write here, Ctrl+S, then tell the mentor.
+# Prove it saved:  cat ~/mastery/labs/linux-lab/day06/checkpoint.txt
+
+# TB — teach-back (3–5 sentences, to a junior): what PATH is, what happens when you type a command,
+#      and why editing ~/.bashrc doesn't change a terminal that is already open.
+TB = PATH is an environment variable containing a list of directories where the shell searches for executable commands. When you type a command, the shell first checks for aliases, functions and built-in commands, then searches the directories in PATH in order. If it cannot find the command, it returns a command not found error. Editing ~/.bashrc does not affect an already open terminal because the file is normally executed when a new interactive Bash shell starts. We can apply the changes immediately using source ~/.bashrc.
+
+# C1 — from ANY folder, ONE command that takes you into your Linux Day 3 lab folder (no ls first)
+C1 = cd ~/mastery/labs/linux-lab/day03
+
+# C2 — read this permission string out loud:  drwxr-x---   (type, owner, group, others — what can each do?)
+C2 = It is a directory. The owner can read, write and execute. The group can read and execute but cannot write. Others have no permissions.
+
+# C3 — the three classic errors: for each, ONE cause
+C3a (command not found) = The executable is not available in any directory listed in PATH.
+C3b (Permission denied) = The user does not have the required permission to perform the operation.
+C3c (No such file or directory) = The specified file or directory does not exist at the given path.
+
+# MM — Phase 1 mind map from memory (Days 1–6). Write it as an indented list, e.g.
+#   Linux Phase 1
+#     Day 1 where am I: pwd, ...
+#     ...
+MM =
+  

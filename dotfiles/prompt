@@ -1,0 +1,5 @@
+# prompt — set PS1 (what your prompt looks like). Must show the current folder (\w).
+# \u = user   \h = computer name   \w = current folder (~ for home)   \$ = $ sign   \n = new line
+# Colour (optional): \[\e[32m\] green  \[\e[34m\] blue  \[\e[33m\] yellow  \[\e[0m\] back to normal
+
+PS1="\[\e[32m\]\w\[\e[0m\] \$ "

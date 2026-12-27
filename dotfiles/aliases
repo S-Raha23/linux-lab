@@ -1,0 +1,7 @@
+# aliases — YOUR shortcuts. One per line, like:   alias name='the long command'
+# Rules: no spaces around =, single quotes around the command. Write at least 5.
+alias m='cd ~/mastery'
+alias labs='cd /home/soubh_raha24--/mastery/labs/linux-lab'
+alias ll='ls -alF'
+alias c='clear'
+alias ..='cd ..'

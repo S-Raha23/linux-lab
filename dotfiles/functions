@@ -1,0 +1,11 @@
+# functions — mini scripts that take arguments ($1 = first word after the name)
+# 1. mkcd  : make a folder (with parents) AND cd into it.   mkcd a/b/c
+# 2. labday: jump to a Linux lab day folder.                 labday 06  → ~/mastery/labs/linux-lab/day06
+
+mkcd(){
+    mkdir -p "$1" && cd "$1"; 
+}
+
+labday(){
+    cd ~/mastery/labs/linux-lab/day"$1";
+}

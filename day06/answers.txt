@@ -1,0 +1,17 @@
+# Linux Day 6 — write ONE line after each "=". Save (Ctrl+S), then run:  ./reveal.sh
+# ── Warm-up (from memory, no notes) ──
+# W1: name the two slashes and what each one does
+W1 =
+# W2: one sentence — WHY is working in /mnt/c slow?
+W2 =
+# W3: a file you have never seen — the 3 commands, in order
+W3 =
+# ── Prediction sheet ──
+# P1: terminal A runs  export X=5 . You open a brand-new terminal B and run  echo $X . What prints?
+P1 =
+# P2: Y=7 (NO export), then  bash -c 'echo $Y' . What prints?
+P2 =
+# P3: what does  which ls  print?  and what does  type cd  print?
+P3 =
+# P4: you add an alias to ~/.bashrc with nano, save, and type the alias in the SAME terminal. What happens?
+P4 =
