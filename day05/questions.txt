@@ -1,0 +1,7 @@
+Permission hunt — answer in answers.txt, one line each, e.g.  H1=diary.txt
+Use only:  cd   ls -l   ls -ld <folder>
+H1  Which FILE can only its owner read (group and others get nothing)?
+H2  Which FILE can members of the group change (write)?
+H3  Which TWO scripts (.sh) can be run right now? Write both:  H3=a.sh,b.sh
+H4  Which FOLDER can "others" not enter at all?
+H5  For team_tool.sh: can "others" run it?  H5=yes  or  H5=no
