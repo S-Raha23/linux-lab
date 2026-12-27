@@ -1,0 +1,5 @@
+# compiled leftovers
+a.out
+*.o
+# copy of my machine's ~/.bashrc — machine-specific, not part of the lab
+bashrc.backup

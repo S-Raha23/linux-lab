@@ -1,0 +1,15 @@
+# linux-lab
+
+My work from a 20-day Linux / command-line course, done on WSL Ubuntu. Not a product — a work log, one folder per lesson.
+
+**Run a day's check:** `bash dayNN/check*.sh`
+**Highlight:** [`dotfiles/`](dotfiles/) — my shell setup (aliases, functions, prompt), loaded from `~/.bashrc`.
+
+| Day | Topic |
+|---|---|
+| 01 | terminal vs shell, `pwd` `ls` `cd` — treasure hunt through a folder "house" |
+| 02 | `mkdir -p`, `cp -r`, `mv`, `rm`, absolute vs relative paths, globs |
+| 03 | WSL's two filesystems, `/mnt/c` vs Linux side — measured speed test |
+| 04 | reading files: `cat` `less` `head` `tail` `wc` `file`, `man` |
+| 05 | permissions, `chmod` (symbolic + numeric), `sudo`, `apt` |
+| 06 | environment variables, `export`, `PATH`, `~/.bashrc`, aliases vs functions → `dotfiles/` |
