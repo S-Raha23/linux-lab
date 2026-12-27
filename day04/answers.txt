@@ -1,0 +1,5 @@
+Q1=ORCHID-7
+Q2=LANTERN
+Q3=347
+Q4=compass
+Q5=OAK

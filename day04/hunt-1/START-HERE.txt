@@ -1,0 +1,11 @@
+Welcome, detective. Five facts are hidden in this folder.
+Use ONLY today's commands: cat, less, head, tail, wc, file (plus ls/cd from earlier days).
+Write each answer in ../answers.txt using nano, then run:  bash ../check.sh
+
+Q1. The vault code is on the VERY FIRST line of vault/codes.txt. (It is 3000 lines long.)
+Q2. The thief's last log entry is the VERY LAST line of logs/server.log. What item was taken?
+Q3. How many guests are on guests/guestlist.txt? (one guest per line)
+Q4. In attic/ there are six boxes with no file extension. Only ONE is plain text.
+    Which box is it, and what single word is written inside? (answer the word)
+Q5. Somewhere in the middle of diary/diary.txt the diary says where the treasure is buried.
+    Open it in less and search. What is it buried under? (one word)
