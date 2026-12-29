@@ -1,0 +1,5 @@
+wc: tests/big: No such file or directory
+wc: numbers.in: No such file or directory
+0 total
+2 tests/one.in
+2 tests/small.in

@@ -1,6 +1,6 @@
 # linux-lab
 
-My work from a 20-day Linux / command-line course, done on WSL Ubuntu. Not a product — a work log, one folder per lesson.
+My work from a 12-day Linux / command-line course, done on WSL Ubuntu. Not a product — a work log, one folder per lesson.
 
 **Run a day's check:** `bash dayNN/check*.sh`
 **Highlight:** [`dotfiles/`](dotfiles/) — my shell setup (aliases, functions, prompt), loaded from `~/.bashrc`.
@@ -14,3 +14,4 @@ My work from a 20-day Linux / command-line course, done on WSL Ubuntu. Not a pro
 | 05 | permissions, `chmod` (symbolic + numeric), `sudo`, `apt` |
 | 06 | environment variables, `export`, `PATH`, `~/.bashrc`, aliases vs functions → `dotfiles/` |
 | 07 | pipes, redirection, `grep`, `find` — pulling errors out of a server log, finding uses of a function |
+| 08 | shell scripts: arguments, exit codes, loops, quoting — `runtests.sh` compiles a C++ file and runs it on every test |
