@@ -1,0 +1,2 @@
+deploy: cannot copy secrets.env: No such file or directory
+deploy: port 8080 already in use

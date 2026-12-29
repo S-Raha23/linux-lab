@@ -1,0 +1,3 @@
+step 1: copying files
+step 2: starting server
+step 3: finished

@@ -13,3 +13,4 @@ My work from a 20-day Linux / command-line course, done on WSL Ubuntu. Not a pro
 | 04 | reading files: `cat` `less` `head` `tail` `wc` `file`, `man` |
 | 05 | permissions, `chmod` (symbolic + numeric), `sudo`, `apt` |
 | 06 | environment variables, `export`, `PATH`, `~/.bashrc`, aliases vs functions → `dotfiles/` |
+| 07 | pipes, redirection, `grep`, `find` — pulling errors out of a server log, finding uses of a function |
