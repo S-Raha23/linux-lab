@@ -15,3 +15,4 @@ My work from a 12-day Linux / command-line course, done on WSL Ubuntu. Not a pro
 | 06 | environment variables, `export`, `PATH`, `~/.bashrc`, aliases vs functions → `dotfiles/` |
 | 07 | pipes, redirection, `grep`, `find` — pulling errors out of a server log, finding uses of a function |
 | 08 | shell scripts: arguments, exit codes, loops, quoting — `runtests.sh` compiles a C++ file and runs it on every test |
+| 09 | processes and ports: `ps`, `ss`, `kill`, `curl -i` — freeing a taken port, finding a server on an unknown port |
